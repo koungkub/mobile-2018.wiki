@@ -2,7 +2,7 @@
 
 1. Filename
 - use underscore between word
-- i.e. `<fragment_name>_<optional>`
+- i.e. `<fragmentname>_<optional>`
 
 2. element
 - use underscore between word
