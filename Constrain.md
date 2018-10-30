@@ -1,6 +1,4 @@
-Welcome to the mobile-2018 wiki!
-
-Rule to create layout:
+# Rule to create layout:
 
 1. Filename
 - use underscore between word
