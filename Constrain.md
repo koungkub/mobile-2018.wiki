@@ -11,7 +11,7 @@
 ### Usage
 
 1. Filename
-- `Login.xml`
+- `login.xml`
 
 2. element
 - `login_btn_submit`
